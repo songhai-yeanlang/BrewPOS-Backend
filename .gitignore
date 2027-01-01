@@ -22,3 +22,4 @@ scripts/*
 .postman/
 pos_coffee_api.postman_collection.json
 *.postman_collection.json
+
